@@ -15,3 +15,5 @@ The core vision of fishboneOS is to provide an ultra-modular operating system "p
 . This isolation ensures that if one module fails, the rest of the system remains retrievable and stable.
 
 - Simplicity over Performance: The codebase will prioritize clean, readable C and Assembly. The goal is a system that is easy to audit and modify, ensuring it can be used and understood by other people in the OSDev community.
+
+_Created: 20251225_
